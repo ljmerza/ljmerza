@@ -52,6 +52,7 @@ Frontend            │ React, Redux, TypeScript, Angular, Tailwind, Storybook
 | [tracking-numbers](https://github.com/ljmerza/tracking-numbers) | Home Assistant integration that pulls tracking numbers from 40+ shipping providers | ![Stars](https://img.shields.io/github/stars/ljmerza/tracking-numbers?style=flat-square) |
 | [utilities_email_tracker](https://github.com/ljmerza/utilities_email_tracker) | Polls IMAP and parses utility-bill emails into a Home Assistant sensor | ![Stars](https://img.shields.io/github/stars/ljmerza/utilities_email_tracker?style=flat-square) |
 | [utilities_email_tracker_card](https://github.com/ljmerza/utilities_email_tracker_card) | Lovelace card for displaying parsed utility-bill emails | ![Stars](https://img.shields.io/github/stars/ljmerza/utilities_email_tracker_card?style=flat-square) |
+| [zwave-multicast-group](https://github.com/ljmerza/zwave-multicast-group) | Groups Z-Wave JS covers, lights, switches or fans in Home Assistant and commands them with one multicast frame, so they start together instead of a second apart | ![Stars](https://img.shields.io/github/stars/ljmerza/zwave-multicast-group?style=flat-square) |
 
 ### Open Source Projects I Maintain
 
