@@ -1,6 +1,6 @@
 # Leonardo Merza
 
-**Senior Software Engineer** | Raleigh, NC
+**Staff Engineer** | Raleigh, NC
 
 [![Website](https://img.shields.io/badge/Website-lmerza.com-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lmerza.com)
 [![GitHub](https://img.shields.io/badge/GitHub-ljmerza-181717?style=for-the-badge&logo=github)](https://github.com/ljmerza)
@@ -11,11 +11,11 @@
 
 ## About Me
 
-Backend engineer with 10+ years building distributed, asynchronous systems, mostly in Python with some Go and Java. I work on the server side: event pipelines, task queues, cache layers, and the concurrency and backpressure controls that keep them correct under load.
+Staff engineer focused on full stack architecture, with 10+ years building software across the stack, mostly in Python and TypeScript with some Go and Java. A big part of my work is cross-team communication, building architectural contracts between teams and developing internal tools for faster development, performance and security.
 
-Right now I build B2B backend services for a network of RF sensors that produces 100k+ events a day, running on ECS and EKS with Terraform on AWS. Day to day that means asyncio and FastAPI services, Celery workers on SQS with retry and dead-letter queues, Kafka consumers, Redis/Valkey and Memcached for caching, DynamoDB for high-write access patterns, and Elasticsearch/OpenSearch for search and event indexing at that volume.
+I'm all in on AI and use it heavily day to day to augment my work. Security is a growing concern I focus on, especially in an AI enhanced world.
 
-I spent a good chunk of those years in React and TypeScript, so I can own a feature end to end. The problems I go looking for are the distributed ones, though. Outside of work I write Home Assistant integrations and cards and run a self-hosted home lab.
+Outside of work I run a self-hosted home lab and write Home Assistant integrations and cards, most of which are below. More about me on [lmerza.com](https://lmerza.com/about/).
 
 ## Tech Stack
 
