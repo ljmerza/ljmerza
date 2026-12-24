@@ -11,11 +11,11 @@
 
 ## About Me
 
-Staff engineer focused on full stack architecture, with 10+ years building software across the stack, mostly in Python and TypeScript with some Go and Java. A big part of my work is cross-team communication, building architectural contracts between teams and developing internal tools for faster development, performance and security.
+Staff engineer. I've gone from telecom to software-defined radio to payment systems. I learn new domains fast so I can make the right technical decisions, then use AI to ship quickly and precisely.
 
-I'm all in on AI and use it heavily day to day to augment my work. Security is a growing concern I focus on, especially in an AI enhanced world.
+My focus is the bridge between product and engineering. The more code AI writes, the more it matters that someone can turn what the product needs into the right technical plan.
 
-Outside of work I run a self-hosted home lab and write Home Assistant integrations and cards, most of which are below. More about me on [lmerza.com](https://lmerza.com/about/).
+Outside of work I build a wide variety of open source software, mostly for home automation, and run my own server rack at home. Most of the projects are below. More about me on [lmerza.com](https://lmerza.com/about/).
 
 ## Tech Stack
 
