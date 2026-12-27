@@ -54,6 +54,14 @@ Frontend            │ React, Redux, TypeScript, Angular, Tailwind, Storybook
 | [utilities_email_tracker_card](https://github.com/ljmerza/utilities_email_tracker_card) | Lovelace card for displaying parsed utility-bill emails | ![Stars](https://img.shields.io/github/stars/ljmerza/utilities_email_tracker_card?style=flat-square) |
 | [zwave-multicast-group](https://github.com/ljmerza/zwave-multicast-group) | Groups Z-Wave JS covers, lights, switches or fans in Home Assistant and commands them with one multicast frame, so they start together instead of a second apart | ![Stars](https://img.shields.io/github/stars/ljmerza/zwave-multicast-group?style=flat-square) |
 
+### AI Projects
+
+| Project | Description | Language |
+|---------|-------------|----------|
+| [agent-airlock](https://github.com/ljmerza/agent-airlock) | Claude Code mod that runs a separate Claude Code in its own Docker container. Claude works on a copy of the project with no internet until you allow it, and with limits on time, disk and memory | Python, TypeScript |
+| [misheard](https://github.com/ljmerza/misheard) | Claude Code mod that fixes the words voice dictation mishears before Claude reads the prompt. Learns new ones when you correct it | TypeScript |
+| [prompt-spellcheck](https://github.com/ljmerza/prompt-spellcheck) | Claude Code plugin that fixes spelling and typos in each typed prompt with Haiku before the model reads it. Leaves code, paths and commands alone, and toggles with `/spellcheck on\|off` | TypeScript |
+
 ### Open Source Projects I Maintain
 
 | Project | Description | Language |
@@ -66,7 +74,6 @@ Frontend            │ React, Redux, TypeScript, Angular, Tailwind, Storybook
 | [Hypernova](https://github.com/ljmerza/Hypernova) | Drive Claude Code agents on your own Linux server from an Android phone. Approve, answer, start and follow sessions over your local network or VPN, with no cloud service in between, across several servers at once | Kotlin, TypeScript |
 | [latchpoint](https://github.com/latchpoint/latchpoint) | Self-hosted alarm system that integrates with Home Assistant, MQTT, Z-Wave JS, and Frigate. Includes a rules engine for automated responses and live status updates | Python |
 | [nodered-mcp](https://github.com/ljmerza/nodered-mcp) | MCP server for reading, querying, and editing a Node-RED flows.json. Canvas aware, with a layout gate that refuses edits that would collide with existing nodes or groups | Python |
-| [prompt-spellcheck](https://github.com/ljmerza/prompt-spellcheck) | Claude Code plugin that fixes spelling and typos in each typed prompt with Haiku before the model reads it. Leaves code, paths and commands alone, and toggles with `/spellcheck on\|off` | TypeScript |
 | [py-our-groceries](https://github.com/ljmerza/py-our-groceries) | Unofficial async Python client for the Our Groceries shopping list API, published to PyPI as `ourgroceries`. Powers the Home Assistant Our Groceries integration | Python |
 | [unifi_firmware](https://github.com/ljmerza/unifi_firmware) | Weekly scraper and web UI for UniFi firmware releases. Reads the download JSON backend directly, groups releases by device, and stores everything in SQLite | Python |
 | [wifi-shepard](https://github.com/ljmerza/wifi-shepard) | Docker daemon that watches a wireless network and re-roams misbehaving 2.4 GHz IoT clients across APs through a brand-agnostic controller interface, UniFi first | Python |
