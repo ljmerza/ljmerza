@@ -77,6 +77,7 @@ Frontend            │ React, Redux, TypeScript, Angular, Tailwind, Storybook
 | [py-our-groceries](https://github.com/ljmerza/py-our-groceries) | Unofficial async Python client for the Our Groceries shopping list API, published to PyPI as `ourgroceries`. Powers the Home Assistant Our Groceries integration | Python |
 | [unifi_firmware](https://github.com/ljmerza/unifi_firmware) | Weekly scraper and web UI for UniFi firmware releases. Reads the download JSON backend directly, groups releases by device, and stores everything in SQLite | Python |
 | [wifi-shepard](https://github.com/ljmerza/wifi-shepard) | Docker daemon that watches a wireless network and re-roams misbehaving 2.4 GHz IoT clients across APs through a brand-agnostic controller interface, UniFi first | Python |
+| [wled-sync-relay](https://github.com/ljmerza/wled-sync-relay) | Gets Music Assistant's WLED Audio Sync to WLEDs on another network or VLAN, where its multicast doesn't reach. A small container that sends each packet straight to the WLEDs, marked as high priority for Wi-Fi | Rust |
 
 ### DevOps & Infrastructure
 
